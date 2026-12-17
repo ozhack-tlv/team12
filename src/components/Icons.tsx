@@ -1,0 +1,16 @@
+type P = { className?: string };
+const base = { width: 24, height: 24, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.5, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+export const ShieldIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" /><path d="M9 12l2 2 4-4" /></svg>);
+export const CoinsIcon = ({ className }: P) => (<svg {...base} className={className}><circle cx="12" cy="12" r="8.5" /><path d="M14.5 9.5c-.4-.9-1.4-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1 1.6 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2.1-.6-2.5-1.5M12 6.5V8m0 8v1.5" /></svg>);
+export const CompassIcon = ({ className }: P) => (<svg {...base} className={className}><circle cx="12" cy="12" r="8.5" /><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z" /></svg>);
+export const ArrowIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M19 12H5m5-5l-5 5 5 5" /></svg>);
+export const UsersIcon = ({ className }: P) => (<svg {...base} className={className}><circle cx="9" cy="8.5" r="3" /><path d="M3.5 19c.5-3 2.7-5 5.5-5s5 2 5.5 5M16 6a3 3 0 010 5.5M17.5 14c1.8.5 3 2.3 3.2 5" /></svg>);
+export const UserIcon = ({ className }: P) => (<svg {...base} className={className}><circle cx="12" cy="8.5" r="3.5" /><path d="M5 20c.6-3.6 3.3-6 7-6s6.4 2.4 7 6" /></svg>);
+export const BoltIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M13 3L5 13.5h6L10 21l8-10.5h-6L13 3z" /></svg>);
+export const ClockIcon = ({ className }: P) => (<svg {...base} className={className}><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>);
+export const AlertIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M12 4l9 15.5H3L12 4z" /><path d="M12 10v4m0 3v.01" /></svg>);
+export const CheckIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>);
+export const MenuIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M4 8h16M4 16h16" /></svg>);
+export const CloseIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M6 6l12 12M18 6L6 18" /></svg>);
+export const SearchIcon = ({ className }: P) => (<svg {...base} className={className}><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>);
+export const FlameIcon = ({ className }: P) => (<svg {...base} className={className}><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 .3 1.5 1 2 2 2 0-3-1-5 1-8z" /></svg>);
